@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** هل يكفي إنتاج القمح؟ وكيف تغيّر الاعتماد على الواردات؟
+**Questions it answers:** Does wheat output keep up, and how did import dependence change?
+
 ### تطبيق تحليل ومحاكاة من قاعدة بيانات AMIS المنشورة على كتالوج الفاو — ملف HTML واحد يعمل بدون إنترنت
 
 ---
@@ -175,3 +178,19 @@ LOG.md                     project log
 - Opens in a current Chrome, Edge or Firefox. No installation.
 - Numbers use Latin digits (1234.5) in both languages so they paste into Excel cleanly.
 - “Download CSV” writes UTF-8 with a BOM so Arabic opens correctly in Excel.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/app/AMIS-Food-Markets.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/app/AMIS-Food-Markets.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
