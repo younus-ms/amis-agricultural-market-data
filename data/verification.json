@@ -1,0 +1,677 @@
+{
+ "checked_at": "2026-12-26T18:46:50.085427Z",
+ "app": "file://.",
+ "sql_url": "https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql",
+ "passed": 67,
+ "total": 67,
+ "series_passed": 32,
+ "series_total": 32,
+ "analysis_passed": 35,
+ "analysis_total": 35,
+ "results": [
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "production",
+   "entity": "818",
+   "year": 2015,
+   "api": 9.608,
+   "snapshot": 9.608,
+   "app_rendered": 9.61,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2015",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "production",
+   "entity": "818",
+   "year": 2024,
+   "api": 9.437,
+   "snapshot": 9.437,
+   "app_rendered": 9.44,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "imports_nmy",
+   "entity": "818",
+   "year": 2020,
+   "api": 12.146,
+   "snapshot": 12.146,
+   "app_rendered": 12.15,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2020",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "imports_nmy",
+   "entity": "818",
+   "year": 2024,
+   "api": 12.73,
+   "snapshot": 12.73,
+   "app_rendered": 12.73,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "closing_stocks",
+   "entity": "818",
+   "year": 2024,
+   "api": 1.159129,
+   "snapshot": 1.159129,
+   "app_rendered": 1.16,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "food_use",
+   "entity": "818",
+   "year": 2012,
+   "api": 16.25,
+   "snapshot": 16.25,
+   "app_rendered": 16.25,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2012",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "exports_nmy",
+   "entity": "682",
+   "year": 2024,
+   "api": 0.15,
+   "snapshot": 0.15,
+   "app_rendered": 0.15,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "production",
+   "entity": "792",
+   "year": 2018,
+   "api": 20.0,
+   "snapshot": 20.0,
+   "app_rendered": 20.0,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2018",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "imports_nmy",
+   "entity": "710",
+   "year": 2013,
+   "api": 1.668,
+   "snapshot": 1.668,
+   "app_rendered": 1.67,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2013",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "domestic_utilization",
+   "entity": "818",
+   "year": 2019,
+   "api": 21.07,
+   "snapshot": 21.07,
+   "app_rendered": 21.07,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2019",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "4",
+   "indicator": "production",
+   "entity": "818",
+   "year": 2018,
+   "api": 2.520611,
+   "snapshot": 2.520611,
+   "app_rendered": 2.52,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=4&region=all&year=2018",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "4",
+   "indicator": "exports_nmy",
+   "entity": "818",
+   "year": 2015,
+   "api": 0.387395,
+   "snapshot": 0.387395,
+   "app_rendered": 0.39,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=4&region=all&year=2015",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "4",
+   "indicator": "production",
+   "entity": "710",
+   "year": 2022,
+   "api": 0.002001,
+   "snapshot": 0.002001,
+   "app_rendered": 0.0,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=4&region=all&year=2022",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "4",
+   "indicator": "imports_nmy",
+   "entity": "682",
+   "year": 2024,
+   "api": 1.793492,
+   "snapshot": 1.793492,
+   "app_rendered": 1.79,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=4&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "5",
+   "indicator": "imports_nmy",
+   "entity": "818",
+   "year": 2016,
+   "api": 8.2,
+   "snapshot": 8.2,
+   "app_rendered": 8.2,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2016",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "5",
+   "indicator": "production",
+   "entity": "792",
+   "year": 2024,
+   "api": 8.1,
+   "snapshot": 8.1,
+   "app_rendered": 8.1,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "5",
+   "indicator": "feed_use",
+   "entity": "818",
+   "year": 2023,
+   "api": 10.307,
+   "snapshot": 10.307,
+   "app_rendered": 10.31,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2023",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "5",
+   "indicator": "closing_stocks",
+   "entity": "710",
+   "year": 2020,
+   "api": 3.035,
+   "snapshot": 3.035,
+   "app_rendered": 3.04,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2020",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "6",
+   "indicator": "imports_nmy",
+   "entity": "818",
+   "year": 2024,
+   "api": 4.6,
+   "snapshot": 4.6,
+   "app_rendered": 4.6,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=6&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "6",
+   "indicator": "production",
+   "entity": "818",
+   "year": 2014,
+   "api": 0.04,
+   "snapshot": 0.04,
+   "app_rendered": 0.04,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=6&region=all&year=2014",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "6",
+   "indicator": "domestic_utilization",
+   "entity": "682",
+   "year": 2021,
+   "api": 0.765,
+   "snapshot": 0.765,
+   "app_rendered": 0.77,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=6&region=all&year=2021",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "6",
+   "indicator": "imports_nmy",
+   "entity": "792",
+   "year": 2024,
+   "api": 4.1,
+   "snapshot": 4.1,
+   "app_rendered": 4.1,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=6&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "1",
+   "indicator": "opening_stocks",
+   "entity": "792",
+   "year": 2021,
+   "api": 5.796,
+   "snapshot": 5.796,
+   "app_rendered": 5.8,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2021",
+   "pass": true
+  },
+  {
+   "kind": "published",
+   "crop": "5",
+   "indicator": "exports_nmy",
+   "entity": "710",
+   "year": 2024,
+   "api": 2.71,
+   "snapshot": 2.71,
+   "app_rendered": 2.71,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "1",
+   "indicator": "stocks_use",
+   "entity": "818",
+   "year": 2024,
+   "api": 5.042102744790987,
+   "snapshot": 5.042102744790987,
+   "app_rendered": 5.0,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "1",
+   "indicator": "import_dependence",
+   "entity": "818",
+   "year": 2024,
+   "api": 55.37430945234677,
+   "snapshot": 55.37430945234677,
+   "app_rendered": 55.4,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "5",
+   "indicator": "import_dependence",
+   "entity": "818",
+   "year": 2024,
+   "api": 60.7168458781362,
+   "snapshot": 60.7168458781362,
+   "app_rendered": 60.7,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "4",
+   "indicator": "export_share",
+   "entity": "818",
+   "year": 2024,
+   "api": 3.401864272009127,
+   "snapshot": 3.401864272009127,
+   "app_rendered": 3.4,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=4&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "1",
+   "indicator": "self_sufficiency",
+   "entity": "818",
+   "year": 2024,
+   "api": 41.05006742355039,
+   "snapshot": 41.05006742355039,
+   "app_rendered": 41.1,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "6",
+   "indicator": "import_dependence",
+   "entity": "818",
+   "year": 2024,
+   "api": 100.76670317634171,
+   "snapshot": 100.76670317634171,
+   "app_rendered": 100.8,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=6&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "5",
+   "indicator": "stocks_use",
+   "entity": "710",
+   "year": 2024,
+   "api": 11.267605633802816,
+   "snapshot": 11.267605633802816,
+   "app_rendered": 11.3,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=5&region=all&year=2024",
+   "pass": true
+  },
+  {
+   "kind": "derived",
+   "crop": "1",
+   "indicator": "utilization",
+   "entity": "792",
+   "year": 2023,
+   "api": 31.249,
+   "snapshot": 31.249,
+   "app_rendered": 31.25,
+   "url": "https://api.data.apps.fao.org/api/v2/bigquery?sql_url=https://data.apps.fao.org/catalog/dataset/10d3d4ae-120d-4f55-90f5-34d36fc9f922/resource/1f2b85b1-837e-4a11-ba5b-fc85b4680769/download/amis-parameterized-query.sql&database=CBS&product=1&region=all&year=2023",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 56,
+   "figure": "In 2010/11",
+   "recomputed": 17.690285000000003,
+   "rendered": "17.69million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 56,
+   "figure": "In 2024/25",
+   "recomputed": 26.807000000000002,
+   "rendered": "26.81million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 56,
+   "figure": "Annual rate",
+   "recomputed": 3.013421753960288,
+   "rendered": "3.0%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 57,
+   "figure": "In 2010/11",
+   "recomputed": 57.319596603446456,
+   "rendered": "57.3%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 57,
+   "figure": "In 2024/25",
+   "recomputed": 47.48759652329615,
+   "rendered": "47.5%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 58,
+   "figure": "In 2010/11",
+   "recomputed": 42.33962313213156,
+   "rendered": "42.3%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 58,
+   "figure": "In 2024/25",
+   "recomputed": 51.91554444734584,
+   "rendered": "51.9%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 61,
+   "figure": "In 2010/11",
+   "recomputed": 1.0256420885655795,
+   "rendered": "1.03imported tonnes per tonne grown",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 61,
+   "figure": "In 2024/25",
+   "recomputed": 1.296396957551185,
+   "rendered": "1.30imported tonnes per tonne grown",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 62,
+   "figure": "In 2010/11",
+   "recomputed": 4451.862386559572,
+   "rendered": "4,452",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 62,
+   "figure": "In 2024/25",
+   "recomputed": 3757.8521938657045,
+   "rendered": "3,758",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 64,
+   "figure": "Highest cover",
+   "recomputed": 30.819531543120544,
+   "rendered": "30.8%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 64,
+   "figure": "Lowest cover",
+   "recomputed": 5.042102744790987,
+   "rendered": "5.0%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 66,
+   "figure": "Thinnest",
+   "recomputed": 3.2858707557502735,
+   "rendered": "3.3%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 66,
+   "figure": "Thickest",
+   "recomputed": 14.868056617559597,
+   "rendered": "14.9%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 67,
+   "figure": "Total drawdown",
+   "recomputed": -5.227771000000001,
+   "rendered": "−5.23million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 68,
+   "figure": "Top five share",
+   "recomputed": 86.54583444448517,
+   "rendered": "86.5%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 68,
+   "figure": "Largest holder",
+   "recomputed": 56.89606941875721,
+   "rendered": "56.9%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 72,
+   "figure": "Surplus seasons",
+   "recomputed": 7.0,
+   "rendered": "7 / 15",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 72,
+   "figure": "Deficit seasons",
+   "recomputed": 8.0,
+   "rendered": "8 / 15",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 74,
+   "figure": "Set exports 2024",
+   "recomputed": 193.11070300000003,
+   "rendered": "193.1million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 74,
+   "figure": "Set imports 2024",
+   "recomputed": 97.966252,
+   "rendered": "98.0million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 75,
+   "figure": "Seasons deficit in all four",
+   "recomputed": 8.0,
+   "rendered": "8 / 15",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 75,
+   "figure": "Deficit 2024",
+   "recomputed": -25.010559,
+   "rendered": "−25.01million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 80,
+   "figure": "Buyer concentration",
+   "recomputed": 756.2514497857086,
+   "rendered": "756",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 80,
+   "figure": "Seller concentration",
+   "recomputed": 1535.411229332521,
+   "rendered": "1,535",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 83,
+   "figure": "Least concentrated",
+   "recomputed": 1405.0531253095521,
+   "rendered": "1,405",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 83,
+   "figure": "Most concentrated",
+   "recomputed": 2859.443271774989,
+   "rendered": "2,859",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 90,
+   "figure": "Target 2035",
+   "recomputed": 9.5475,
+   "rendered": "9.55million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 90,
+   "figure": "Production growth needed",
+   "recomputed": 12.711591743586359,
+   "rendered": "12.7%per year",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 95,
+   "figure": "Worst fall",
+   "recomputed": -0.9210000000000012,
+   "rendered": "−0.92million tonnes",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 98,
+   "figure": "Rows with a difference",
+   "recomputed": 6.0,
+   "rendered": "6",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 100,
+   "figure": "2026/27 (provisional)",
+   "recomputed": 33.779761904761905,
+   "rendered": "33.8%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 100,
+   "figure": "2024/25 (final)",
+   "recomputed": 18.154761904761905,
+   "rendered": "18.2%",
+   "pass": true
+  },
+  {
+   "kind": "analysis",
+   "analysis": 105,
+   "figure": "Rows in the database",
+   "recomputed": 1605.0,
+   "rendered": "1605",
+   "pass": true
+  }
+ ]
+}
